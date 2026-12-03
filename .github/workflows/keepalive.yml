@@ -2,7 +2,7 @@ name: Streamlit Keepalive
 
 on:
   schedule:
-    - cron: '0 */6 * * *'  # 6時間ごと（UTC基準）
+    - cron: '0 */4 * * *'  # 4時間ごと（UTC基準）
   workflow_dispatch:  # Actionsタブから手動実行したいとき用
 
 permissions:
